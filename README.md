@@ -10,25 +10,18 @@ A **Upstream Technology** é focada em transformação digital, oferecendo desde
 
 ### Principais Funcionalidades
 
-- **Design Responsivo**: Adaptável a dispositivos móveis, tablets e desktops.
-- **Micro-interações e Animações**: Uso da biblioteca AOS (Animate On Scroll) para transições suaves e engajadoras.
-- **Fundo 3D Dinâmico**: Implementação de um canvas 3D sutil para um visual moderno e tecnológico.
-- **Navegação Intuitiva**: Menu fixo com scroll suave para seções.
-- **Formulário de Contato**: Interface limpa e funcional para captação de leads.
-- **Integração com WhatsApp**: Botão flutuante para contato direto e rápido.
-- **Identidade Visual Consistente**: Uso rigoroso da paleta de cores da marca, incluindo o logo oficial em todos os pontos de contato (favicon, navbar, footer).
+- **Design responsivo**: pensado primeiro para o celular.
+- **Uma animação só**: o arco do logo se desenha no carregamento; respeita "reduzir movimento".
+- **Contato direto no WhatsApp**: o visitante escolhe o assunto e a mensagem abre pronta.
+- **Acessível**: link "pular para o conteúdo", foco visível, menu mobile operável por teclado (Esc fecha).
+- **Leve e seguro**: sem bibliotecas externas de JavaScript; Content-Security-Policy restritiva; links externos com `rel="noopener noreferrer"`.
 
 ## 🛠️ Tecnologias Utilizadas
 
-O projeto foi construído utilizando as seguintes tecnologias:
-
-- **HTML5**: Estrutura semântica e acessível.
-- **CSS3**: Estilização avançada com Flexbox, Grid, variáveis CSS e animações.
-- **JavaScript (ES6+)**: Interatividade, manipulação do DOM e lógica de animação.
-- **Three.js**: Biblioteca 3D para o fundo dinâmico.
-- **AOS (Animate On Scroll)**: Biblioteca para animações ao rolar a página.
-- **Font Awesome**: Ícones vetoriais escaláveis.
-- **Google Fonts**: Tipografia moderna (Outfit).
+- **HTML5** semântico
+- **CSS3** (Grid, variáveis CSS, `:has()`)
+- **JavaScript** puro, sem dependências
+- **Google Fonts**: Bricolage Grotesque
 
 ## 📂 Estrutura de Pastas
 
@@ -47,10 +40,11 @@ upstream/
 
 ## 🎨 Paleta de Cores
 
-- **Primary**: `#6366f1` (Indigo vibrante)
-- **Secondary**: `#ec4899` (Pink moderno)
-- **Dark**: `#0f172a` (Slate muito escuro - Fundo principal)
-- **Text**: `#e2e8f0` (Slate claro - Texto principal)
+- **Ameixa** `#170E2B`: fundo do topo, contato e rodapé
+- **Violeta** `#5B3FE0`: botões e ações
+- **Lilás** `#EDE8FB`: seções de apoio
+- **Papel** `#FBFAFE`: fundo claro
+- **Tinta** `#1C1530`: texto
 
 ## 🔧 Como Executar Localmente
 
@@ -60,7 +54,7 @@ upstream/
    ```
 2. **Navegue até a pasta do projeto:**
    ```bash
-   cd NOME-DO-REPO
+   cd UPSTREAMTEC
    ```
 3. **Abra o arquivo `index.html`** no seu navegador preferido.
 
@@ -77,4 +71,4 @@ Desenvolvido para **Upstream Technology**.
 Recriação focada em performance, estética e usabilidade.
 
 ---
-© 2024 Upstream Technology. Todos os direitos reservados.
+© 2026 Upstream Technology. Todos os direitos reservados.
