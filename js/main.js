@@ -11,7 +11,7 @@ if (toggle && menu) {
     const setOpen = (open) => {
         menu.classList.toggle('is-open', open);
         toggle.setAttribute('aria-expanded', String(open));
-        toggle.querySelector('.menu-toggle-label').textContent = open ? 'Fechar' : 'Menu';
+        toggle.textContent = open ? 'Fechar' : 'Menu';
     };
 
     toggle.addEventListener('click', () => {
